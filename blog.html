@@ -24,6 +24,7 @@
       crossorigin="anonymous"
     />
     <link rel="stylesheet" href="assets/css/style.css" />
+    <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -65,12 +66,12 @@
               <input id="blogSearch" class="form-control" type="search" placeholder="Search by keyword, topic, or phrase" />
             </div>
             <div class="col-md-6">
-              <span class="form-label d-block">Filter by category</span>
-              <div class="d-flex flex-wrap gap-2">
-                <button class="btn btn-sm filter-chip active" data-filter="all" type="button">All</button>
-                <button class="btn btn-sm filter-chip" data-filter="seo" type="button">SEO</button>
-                <button class="btn btn-sm filter-chip" data-filter="performance" type="button">Performance</button>
-                <button class="btn btn-sm filter-chip" data-filter="cro" type="button">CRO</button>
+              <span class="form-label d-block" id="filterLabel">Filter by category</span>
+              <div class="d-flex flex-wrap gap-2" role="group" aria-labelledby="filterLabel">
+                <button class="btn btn-sm filter-chip active" data-filter="all" type="button" aria-pressed="true">All</button>
+                <button class="btn btn-sm filter-chip" data-filter="seo" type="button" aria-pressed="false">SEO</button>
+                <button class="btn btn-sm filter-chip" data-filter="performance" type="button" aria-pressed="false">Performance</button>
+                <button class="btn btn-sm filter-chip" data-filter="cro" type="button" aria-pressed="false">CRO</button>
               </div>
             </div>
           </div>
