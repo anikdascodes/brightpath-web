@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-labelledby="title desc">
+  <title id="title">Case study website redesign visual</title>
+  <desc id="desc">Website screens representing a redesign project.</desc>
+  <rect width="900" height="540" fill="#f8fafc"/>
+  <rect x="80" y="60" width="350" height="420" rx="16" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <rect x="470" y="120" width="350" height="360" rx="16" fill="#dcfce7" stroke="#86efac"/>
+  <rect x="120" y="110" width="270" height="26" rx="6" fill="#bfdbfe"/>
+  <rect x="120" y="154" width="220" height="18" rx="6" fill="#dbeafe"/>
+  <rect x="120" y="194" width="270" height="220" rx="8" fill="#ffffff"/>
+  <rect x="510" y="170" width="270" height="26" rx="6" fill="#bbf7d0"/>
+  <rect x="510" y="214" width="220" height="18" rx="6" fill="#dcfce7"/>
+  <rect x="510" y="254" width="270" height="180" rx="8" fill="#ffffff"/>
+  <text x="120" y="35" font-family="Arial, sans-serif" font-size="30" fill="#0f172a">Case Study Visual</text>
+</svg>

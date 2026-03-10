@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Team collaboration image placeholder</title>
+  <desc id="desc">Three professionals around a strategy board.</desc>
+  <rect width="900" height="600" fill="#eef2ff"/>
+  <rect x="80" y="100" width="740" height="420" rx="24" fill="#ffffff" stroke="#c7d2fe"/>
+  <circle cx="260" cy="300" r="70" fill="#a5b4fc"/>
+  <circle cx="450" cy="300" r="70" fill="#93c5fd"/>
+  <circle cx="640" cy="300" r="70" fill="#6ee7b7"/>
+  <rect x="300" y="190" width="300" height="40" rx="8" fill="#dbeafe"/>
+  <rect x="320" y="370" width="260" height="28" rx="8" fill="#dcfce7"/>
+  <text x="200" y="80" font-family="Arial, sans-serif" font-size="32" fill="#1e293b">BrightPath Strategy Team</text>
+</svg>
